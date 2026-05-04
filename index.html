@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Preparation Guide - Civics & Professional Ethics | CS</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e0e0e0;
+            line-height: 1.7;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.05);
+            border-radius: 30px;
+            backdrop-filter: blur(2px);
+            padding: 30px;
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .subhead {
+            text-align: center;
+            color: #a0a0ff;
+            margin-bottom: 40px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 15px;
+        }
+
+        .score-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #ffd89b, #c7e9fb);
+            color: #1a1a2e;
+            padding: 8px 20px;
+            border-radius: 40px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            text-align: center;
+            width: auto;
+            margin-left: auto;
+            margin-right: auto;
+            display: table;
+        }
+
+        .section {
+            background: rgba(30, 30, 50, 0.7);
+            border-radius: 25px;
+            margin-bottom: 40px;
+            padding: 25px;
+            border-left: 5px solid #ff6b6b;
+            transition: transform 0.3s;
+        }
+
+        .section:hover {
+            transform: translateY(-5px);
+            background: rgba(40, 40, 65, 0.8);
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: #ffd93d;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .section-title span {
+            background: #ff6b6b;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            color: white;
+        }
+
+        .definition-card {
+            background: rgba(0,0,0,0.3);
+            border-radius: 18px;
+            padding: 20px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .def-term {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #ffd93d;
+            border-left: 4px solid #ff6b6b;
+            padding-left: 15px;
+            margin-bottom: 15px;
+        }
+
+        .def-english {
+            background: #0f0f1a;
+            padding: 15px;
+            border-radius: 12px;
+            margin: 15px 0;
+            font-style: italic;
+            border: 1px solid #2a2a3e;
+        }
+
+        .keywords {
+            background: #1a1a2e;
+            padding: 15px;
+            border-radius: 12px;
+            margin: 12px 0;
+        }
+
+        .keyword-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .keyword-item {
+            background: #16213e;
+            padding: 10px;
+            border-radius: 10px;
+            border-left: 3px solid #ff6b6b;
+        }
+
+        .keyword-word {
+            font-weight: bold;
+            color: #ffb347;
+        }
+
+        .example {
+            background: linear-gradient(135deg, #1e3c2c, #0f2a1a);
+            padding: 15px;
+            border-radius: 12px;
+            margin-top: 12px;
+            border: 1px solid #2ecc71;
+        }
+
+        .example-title {
+            color: #2ecc71;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .roman-urdu {
+            color: #a0d6ff;
+            font-size: 0.95rem;
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px dashed #444;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #333;
+        }
+
+        th {
+            background: #ff6b6b;
+            color: white;
+        }
+
+        .memory-shortcut {
+            background: linear-gradient(135deg, #2c2c54, #1a1a3a);
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin: 15px 0;
+        }
+
+        hr {
+            border-color: #333;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            .section-title {
+                font-size: 1.4rem;
+            }
+            .def-term {
+                font-size: 1.2rem;
+            }
+            .keyword-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .badge {
+            display: inline-block;
+            background: #2c3e50;
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            margin-left: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 30px;
+            border-top: 1px solid #333;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>📚 Complete Exam Preparation Guide</h1>
+    <div class="subhead">Civics & Professional Ethics | Computer Science | Requirements Engineering</div>
+    <div class="score-badge">🎯 100 Marks Confirmed • InshaAllah 🎯</div>
+
+    <!-- SECTION 1: CIVICS & ETHICS -->
+    <div class="section">
+        <div class="section-title">
+            🏛️ Section 1: Civics & Professional Ethics
+            <span>Definitions with Examples</span>
+        </div>
+
+        <!-- Civics -->
+        <div class="definition-card">
+            <div class="def-term">1. Civics (شہریت)</div>
+            <div class="def-english">
+                <strong>📖 English:</strong> Civics is the study of the rights and duties of citizenship, including the role of individuals in society, the functioning of government, and the responsibilities of citizens to their communities and nations.
+            </div>
+            <div class="keywords">
+                <strong>🔑 Keywords Explanation (Roman Urdu):</strong>
+                <div class="keyword-grid">
+                    <div class="keyword-item"><span class="keyword-word">Study:</span> Padhai ilm hasil karna</div>
+                    <div class="keyword-item"><span class="keyword-word">Rights (Haqooq):</span> Citizen ko milne wali cheezein (jaise vote)</div>
+                    <div class="keyword-item"><span class="keyword-word">Duties (Farz):</span> Citizen ko karne wale kaam (jaise qanoon marna)</div>
+                    <div class="keyword-item"><span class="keyword-word">Citizenship:</span> Kisi mulk ka official member hona</div>
+                    <div class="keyword-item"><span class="keyword-word">Communities:</span> Logon ka group ek jagah (mohalla, city)</div>
+                </div>
+            </div>
+            <div class="example">
+                <div class="example-title">💡 Example:</div>
+                "Ali ko pata hai ke usay vote dene ka haq hai (right). Jab woh road par kachra nahi phainkta yeh uski duty hai (duty). Civics usay yeh sab sikhata hai."
+                <div class="roman-urdu">🇵🇰 Roman Urdu: Shehriyat rights (haqooq) aur duties (farz) ka study hai. Is mein yeh bataya jata hai ke government kaise kaam karti hai aur citizens ko society mein kya karna chahiye.</div>
+            </div>
+        </div>
+
+        <!-- Ethics -->
+        <div class="definition-card">
+            <div class="def-term">2. Ethics (اخلاقیات)</div>
+            <div class="def-english">
+                <strong>📖 English:</strong> Ethics is the study of how we try to live our lives according to a standard of "right" or "wrong" behavior — in both how we think and act toward others.
+            </div>
+            <div class="keywords">
+                <strong>🔑 Keywords Explanation:</strong>
+                <div class="keyword-grid">
+                    <div class="keyword-item"><span class="keyword-word">Standard:</span> Ek fixed level ya measure</div>
+                    <div class="keyword-item"><span class="keyword-word">Right behavior:</span> Woh kaam jo society accept karti hai</div>
+                    <div class="keyword-item"><span class="keyword-word">Wrong behavior:</span> Woh kaam jo society reject karti hai</div>
+                    <div class="keyword-item"><span class="keyword-word">Act toward others:</span> Dusron ke saath kaisa behavior</div>
+                </div>
+            </div>
+            <div class="example">
+                <div class="example-title">💡 Example:</div>
+                "Agar aap ne road par 1000 rupay paye. Ethics kehti hai ke wapas kar do (right). Agar chupa liye (wrong)."
+                <div class="roman-urdu">🇵🇰 Roman Urdu: Ethics yeh batata hai ke kaam sahi hai ya galat. Ye humein moral standards ke mutabiq zindagi guzarne ka tareeqa sikhati hai.</div>
+            </div>
+        </div>
+
+        <!-- Professional Ethics -->
+        <div class="definition-card">
+            <div class="def-term">3. Professional Ethics (پیشہ ورانہ اخلاقیات)</div>
+            <div class="def-english">
+                <strong>📖 English:</strong> Professional ethics refers to the set of moral principles, values, and standards that guide the behavior and decision-making of individuals within a specific profession. It includes honesty, integrity, accountability, respect, and adherence to professional codes of conduct.
+            </div>
+            <div class="keywords">
+                <div class="keyword-grid">
+                    <div class="keyword-item"><span class="keyword-word">Honesty:</span> Sach bolna aur sachai par chalna (Imandari)</div>
+                    <div class="keyword-item"><span class="keyword-word">Integrity:</span> Sahi kaam karna chahe koi dekh raha ho ya nahi</div>
+                    <div class="keyword-item"><span class="keyword-word">Accountability:</span> Apne kaamon ki zimmedari lena (Jawab-dehi)</div>
+                    <div class="keyword-item"><span class="keyword-word">Code of conduct:</span> Likhe hue rules jo profession mein follow karne hain</div>
+                </div>
+            </div>
+            <div class="example">
+                <div class="example-title">💡 Example:</div>
+                "Ek doctor patient ka medical secret dusron ko nahi batata. Yeh professional ethics hai. Ek CS professional user ki private information leak nahi karega."
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 2: WHISTLE BLOWING -->
+    <div class="section">
+        <div class="section-title">
+            🚨 Section 2: Whistle Blowing
+            <span>Complete Topic</span>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">4. Whistle Blowing</div>
+            <div class="def-english">
+                <strong>📖 English:</strong> Whistle blowing is the disclosure of non-public information about major unethical actions within an organization, revealing wrongdoing to the public or those in authority.
+            </div>
+            <div class="keywords">
+                <div class="keyword-grid">
+                    <div class="keyword-item"><span class="keyword-word">Disclosure:</span> Kisi baat ko logon ke samne rakhna (zaahir karna)</div>
+                    <div class="keyword-item"><span class="keyword-word">Non-public information:</span> Woh information jo public ko nahi pata</div>
+                    <div class="keyword-item"><span class="keyword-word">Major unethical actions:</span> Bade galat kaam jo ethics ke khilaf hain</div>
+                    <div class="keyword-item"><span class="keyword-word">Revealing wrongdoing:</span> Galat kaam ko logon ke samne laana</div>
+                </div>
+            </div>
+            <div class="example">
+                <div class="example-title">💡 Example:</div>
+                "Agar kisi company mein manager illegal kaam kar raha hai aur ek employee police ko bata deta hai, yeh whistle blowing hai."
+            </div>
+            <div class="roman-urdu">🇵🇰 Roman Urdu: Whistle blowing ka matlab hai ke koi employee apni company ke andar honey wale bade unethical ya illegal kaamon ki information public ya authority ke samne rakh de.</div>
+        </div>
+
+        <!-- Types of Whistle Blowing -->
+        <div class="definition-card">
+            <div class="def-term">Types of Whistle Blowing</div>
+            <table>
+                <tr><th>Type</th><th>Definition</th><th>Example</th></tr>
+                <tr><td>Internal</td><td>Andar hi kisi senior ko galat kaam ki report karna</td><td>Employee ne apne manager ko bataya</td></tr>
+                <tr><td>External</td><td>Company ke bahar police ya media ko batana</td><td>TV news channel par fraud expose karna</td></tr>
+                <tr><td>Personal</td><td>Kisi ek individual ke khilaf whistle blowing</td><td>Ek specific employee ki illegal activity report karna</td></tr>
+            </table>
+        </div>
+
+        <!-- 8 Stages -->
+        <div class="definition-card">
+            <div class="def-term">8 Stages of Whistle Blowing</div>
+            <table>
+                <tr><th>Stage</th><th>Action</th><th>Roman Urdu</th></tr>
+                <tr><td>1</td><td>Potential scenario - action ethically wrong</td><td>Lagta hai ke kaam galat hai</td></tr>
+                <tr><td>2</td><td>Seriousness Test - Is it serious enough?</td><td>Kya yeh itna bara issue hai?</td></tr>
+                <tr><td>3</td><td>Reality Check - Discuss with trusted colleagues</td><td>Apne dost se poocho</td></tr>
+                <tr><td>4</td><td>Big Picture - Acquire more information</td><td>Poori information lo</td></tr>
+                <tr><td>5</td><td>Force Management Recognition - Solve internally</td><td>Manager ko samjhao, andar solve karo</td></tr>
+                <tr><td>6</td><td>Upper Management - Tell higher bosses</td><td>Bade boss ko batao</td></tr>
+                <tr><td>7</td><td>Go Outside - Regulatory agencies (not media first)</td><td>Police ya agency ko batao (newspaper nahi)</td></tr>
+                <tr><td>8</td><td>Live with Results - Career rarely continues happy</td><td>Naukri jane ka khatra</td></tr>
+            </table>
+        </div>
+
+        <!-- De George Criteria -->
+        <div class="definition-card">
+            <div class="def-term">De George's Criteria (When is Whistle Blowing Ethical?)</div>
+            <div class="memory-shortcut">Morally PERMISSIBLE (3 conditions) + Morally OBLIGATORY (2 more)</div>
+            <div class="keywords">
+                <strong>✅ 3 conditions for PERMISSIBLE:</strong>
+                <ul style="margin-left: 25px; margin-top: 10px;">
+                    <li>Company will cause considerable harm to public or break laws</li>
+                    <li>Employee identifies a serious threat of harm</li>
+                    <li>Employee has exhausted internal procedures (told supervisor, board)</li>
+                </ul>
+                <strong style="display: block; margin-top: 15px;">✅ 2 additional for OBLIGATORY:</strong>
+                <ul style="margin-left: 25px; margin-top: 10px;">
+                    <li>Whistleblower has accessible documented evidence (proof)</li>
+                    <li>Good reason to believe going public will bring necessary change</li>
+                </ul>
+            </div>
+            <div class="example">
+                <div class="example-title">💡 Example (Obligatory):</div>
+                "Employee ke paas poison ki lab report hai (evidence). Woh jaanta hai ke media par aane se company band ho jayegi. Ab uska whistle blow karna FARZ (obligatory) hai."
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 3: ETHICAL THEORIES -->
+    <div class="section">
+        <div class="section-title">
+            ⚖️ Section 3: Ethical Theories
+            <span>11 Theories Explained</span>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Deontology (Rule-based Ethics)</div>
+            <div class="def-english"><strong>Definition:</strong> An ethical theory based on rules and duties. Certain actions are inherently right or wrong, regardless of consequences.</div>
+            <div class="example"><div class="example-title">💡 Example:</div> "A programmer refuses to copy competitor's code even if it accelerates development. Duty to respect intellectual property law."</div>
+            <div class="roman-urdu">🇵🇰 Roman Urdu: Rules aur farz par based ethics. Chahe natije kuch bhi hon, agar rule hai toh maano.</div>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Utilitarianism (Result-based Ethics)</div>
+            <div class="def-english"><strong>Definition:</strong> Focuses on maximizing overall happiness and minimizing harm. Evaluates actions based on consequences.</div>
+            <div class="example"><div class="example-title">💡 Example:</div> "Security researcher hacks system to expose vulnerabilities, preventing future attacks on millions. Short-term harm justified for long-term good."</div>
+            <div class="roman-urdu">🇵🇰 Roman Urdu: Natijon par based. Sab se zyada logon ki khushi aur sab se kam nuqsan wala kaam behtar hai.</div>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Virtue Theory (Character-based Ethics)</div>
+            <div class="def-english"><strong>Definition:</strong> Focuses on character and moral integrity (honesty, courage, compassion) rather than rules or consequences.</div>
+            <div class="example"><div class="example-title">💡 Example:</div> "Developer openly admits a coding mistake rather than covering it up. Virtues: Honesty & Integrity."</div>
+            <div class="roman-urdu">🇵🇰 Roman Urdu: Character aur moral integrity par focus. Imaan dili, sachai, himmat ahem hain.</div>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Rights Theory</div>
+            <div class="def-english"><strong>Definition:</strong> Emphasizes protection of individual rights (privacy, free speech, ownership) in all ethical decisions.</div>
+            <div class="example"><div class="example-title">💡 Example:</div> "Social media platform balances free speech with moderation policies. User privacy is respected."</div>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Moral Absolutism</div>
+            <div class="def-english"><strong>Definition:</strong> Certain actions are always right or wrong regardless of context, consequences, or personal beliefs.</div>
+            <div class="example"><div class="example-title">💡 Example:</div> "Cybersecurity expert refuses to hack competitor's system even to expose unethical practices. Hacking is always wrong."</div>
+            <div class="roman-urdu">🇵🇰 Roman Urdu: Kuch kaam hamesha sahi ya hamesha galat. Chahe situation kuch bhi ho, koi exception nahi.</div>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Ethical Egoism</div>
+            <div class="def-english"><strong>Definition:</strong> Individuals should act in their own self-interest. An action is morally right if it benefits the individual.</div>
+            <div class="example"><div class="example-title">💡 Example:</div> "Developer finds security flaw but does not report it to avoid extra work. Self-interest over public good."</div>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Moral Autonomy</div>
+            <div class="def-english"><strong>Definition:</strong> Ability to make ethical decisions independently based on rational judgment rather than external pressure.</div>
+            <div class="example"><div class="example-title">💡 Example:</div> "Engineers refuse to work on autonomous weapons despite project being legal and profitable. Independent moral choice."</div>
+        </div>
+    </div>
+
+    <!-- SECTION 4: COMPUTER CRIME & SASSER WORM -->
+    <div class="section">
+        <div class="section-title">
+            🖥️ Section 4: Computer Crime & Sasser Worm Case Study
+            <span>Real Case</span>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Sasser Worm (Real Case - 2004)</div>
+            <div class="keywords">
+                <strong>📌 Key Facts:</strong>
+                <ul style="margin-left: 25px; margin-top: 10px;">
+                    <li><span class="keyword-word">Creator:</span> Sven Jaschan (German teenager)</li>
+                    <li><span class="keyword-word">Spread:</span> Did NOT use email - moved automatically across internet</li>
+                    <li><span class="keyword-word">Target:</span> Windows XP and Windows 2000 vulnerability</li>
+                    <li><span class="keyword-word">Damage:</span> Delta Airlines cancelled ~40 flights | American Express, British Coast Guard, hospitals affected</li>
+                    <li><span class="keyword-word">Punishment:</span> Tried as minor → 21-month suspended sentence + 30 hours community service</li>
+                    <li><span class="keyword-word">Irony:</span> German IT security company hired him as programmer after conviction</li>
+                </ul>
+            </div>
+            <div class="example">
+                <div class="example-title">🪱 Types of Cyber Attacks:</div>
+                <strong>Virus:</strong> Attaches to programs/files, replicates when run<br>
+                <strong>Worm:</strong> Self-replicating, spreads automatically (Sasser was a worm)<br>
+                <strong>Trojan Horse:</strong> Disguised as legitimate software<br>
+                <strong>DoS (Denial of Service):</strong> Overloads server to make it unavailable
+            </div>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Zero-Day Attack</div>
+            <div class="def-english"><strong>Definition:</strong> An attack that takes place BEFORE the software developer knows about the vulnerability or has released a patch.</div>
+            <div class="example"><div class="example-title">💡 Example:</div> "ZOTOB worm targeted Windows 2000 less than a week after Microsoft released a patch. Hackers are getting faster at exploiting flaws."</div>
+            <div class="roman-urdu">🇵🇰 Roman Urdu: Aap ko pata hai ke ghar mein cheekh hai, lekin seal karne se pehle hi chor andar aa gaya.</div>
+        </div>
+    </div>
+
+    <!-- SECTION 5: CS PROFESSIONALS & ETHICS -->
+    <div class="section">
+        <div class="section-title">
+            👨‍💻 Section 5: CS Professionals & Ethics
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">How CS Professionals Contribute to Good Life</div>
+            <div class="keyword-grid">
+                <div class="keyword-item">Mobile banking & online shopping (Convenience)</div>
+                <div class="keyword-item">Social media & video calls (Communication)</div>
+                <div class="keyword-item">E-learning platforms (Education)</div>
+                <div class="keyword-item">Telemedicine & AI diagnosis (Healthcare)</div>
+                <div class="keyword-item">Cybersecurity & emergency apps (Safety)</div>
+                <div class="keyword-item">E-commerce & freelancing (Economic growth)</div>
+            </div>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Harms CS Professionals Can Cause</div>
+            <ul style="margin-left: 25px;">
+                <li>Poor security practices exposing sensitive personal data</li>
+                <li>Cybercrime (hacking, financial frauds)</li>
+                <li>Fake news, deepfakes, misleading advertising</li>
+                <li>Unethical surveillance (spyware)</li>
+                <li>Addictive technology affecting mental health</li>
+            </ul>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Harms CS Professionals Can Prevent</div>
+            <ul style="margin-left: 25px;">
+                <li>Encryption & Multi-factor authentication</li>
+                <li>Strong privacy policies</li>
+                <li>Fair and unbiased AI</li>
+                <li>Fact-checking mechanisms on social media</li>
+                <li>Software reliability and safety for medical/autonomous vehicles</li>
+            </ul>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Obligations of CS Professionals</div>
+            <table>
+                <tr><th>Obligation</th><th>Description</th></tr>
+                <tr><td>Law & Regulations</td><td>Follow PECA (Prevention of Electronic Crimes Act) in Pakistan</td></tr>
+                <tr><td>Public</td><td>Keep users safe</td></tr>
+                <tr><td>Client & Employers</td><td>Do honest work</td></tr>
+                <tr><td>End Users</td><td>Respect privacy</td></tr>
+                <tr><td>Colleagues & Profession</td><td>Share knowledge, respect peers</td></tr>
+            </table>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Professional Codes of Ethics (Organizations)</div>
+            <div class="keyword-grid">
+                <div class="keyword-item"><span class="keyword-word">ACM:</span> Association of Computing Machinery (founded 1947)</div>
+                <div class="keyword-item"><span class="keyword-word">IEEE-CS:</span> Computer Society of IEEE (Software Engineering Code of Ethics)</div>
+                <div class="keyword-item"><span class="keyword-word">AITP:</span> Association of IT Professionals (founded 1996)</div>
+                <div class="keyword-item"><span class="keyword-word">PMI:</span> Project Management Institute (founded 1969)</div>
+            </div>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Code of Ethics & Business Ethics</div>
+            <div class="def-english"><strong>Code of Ethics:</strong> A written document that clearly states what acceptable and unacceptable behaviors are for all employees.</div>
+            <div class="def-english"><strong>Business Ethics:</strong> Principles, values, and standards that guide behavior in the world of business.</div>
+            <div class="example"><div class="example-title">💡 Sources of Business Ethics:</div> Societal Ethics (society standards) | Occupational Ethics (profession standards) | Individual Ethics (personal values) | Organizational Ethics (company beliefs)</div>
+        </div>
+    </div>
+
+    <!-- SECTION 6: REQUIREMENTS ENGINEERING -->
+    <div class="section">
+        <div class="section-title">
+            📋 Section 6: Requirements Engineering (CH 4)
+            <span>SRS & Validation</span>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Requirement</div>
+            <div class="def-english">What a system needs to do or have.</div>
+            <div class="example"><div class="example-title">💡 Example:</div> "User can log in to the system."</div>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Functional vs Non-Functional Requirement</div>
+            <table>
+                <tr><th>Type</th><th>Definition</th><th>Example</th></tr>
+                <tr><td>Functional</td><td>What the system DOES</td><td>"System allows user to register and login"</td></tr>
+                <tr><td>Non-Functional</td><td>How WELL the system works</td><td>"System responds within 2 seconds"</td></tr>
+            </table>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Requirements Engineering Process (5 Steps)</div>
+            <div class="memory-shortcut">🔹 ELICITATION (Get) → ANALYSIS (Fix) → SPECIFICATION (Write) → VALIDATION (Check) → MANAGEMENT (Control) 🔹</div>
+            <div class="keyword-grid">
+                <div class="keyword-item"><span class="keyword-word">Elicitation:</span> Talk to users, ask questions, collect ideas</div>
+                <div class="keyword-item"><span class="keyword-word">Analysis:</span> Remove confusion, solve conflicts, decide priority</div>
+                <div class="keyword-item"><span class="keyword-word">Specification:</span> Write clearly in SRS document</div>
+                <div class="keyword-item"><span class="keyword-word">Validation:</span> Check if requirements correct, complete, consistent</div>
+                <div class="keyword-item"><span class="keyword-word">Management:</span> Handle changes, version control, traceability</div>
+            </div>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">Requirements Validation - 5 Checks</div>
+            <table>
+                <tr><th>Check</th><th>Question</th><th>Bad Example → Good Example</th></tr>
+                <tr><td>Completeness</td><td>Kuch missing to nahi?</td><td>"Patient registration missing" → Include all features</td></tr>
+                <tr><td>Consistency</td><td>Conflicts to nahi?</td><td>"Guest login allowed" + "Login required for all" = CONFLICT</td></tr>
+                <tr><td>Correctness</td><td>Users chahte kya hain?</td><td>User wants simple → don't build complex</td></tr>
+                <tr><td>Clarity</td><td>Clear hai?</td><td>"Fast system" ❌ vs "Response < 2 seconds" ✅</td></tr>
+                <tr><td>Testability</td><td>Test ho sakta hai?</td><td>"User-friendly" ❌ vs "Task completes in 3 steps" ✅</td></tr>
+            </table>
+        </div>
+
+        <div class="definition-card">
+            <div class="def-term">SRS (Software Requirements Specification)</div>
+            <div class="def-english"><strong>Definition:</strong> A formal document that clearly describes all functional and non-functional requirements so that developers, testers, and clients have complete understanding.</div>
+            <div class="keywords">
+                <strong>📑 SRS Sections:</strong>
+                <div class="keyword-grid">
+                    <div class="keyword-item">Preface - Document introduction</div>
+                    <div class="keyword-item">Introduction - System overview & goals</div>
+                    <div class="keyword-item">Glossary - Technical term definitions</div>
+                    <div class="keyword-item">User Requirements - High-level simple language</div>
+                    <div class="keyword-item">System Architecture - Main components structure</div>
+                    <div class="keyword-item">System Models - UML diagrams, flowcharts</div>
+                    <div class="keyword-item">System Evolution - Future changes/upgrades</div>
+                    <div class="keyword-item">Appendices & Index - Extra info + navigation</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- QUICK MEMORY TABLE -->
+    <div class="section">
+        <div class="section-title">
+            ⚡ Quick Memory Table (Exam Ke Liye)
+        </div>
+        <table>
+            <tr><th>#</th><th>Term</th><th>1 Line (English)</th><th>1 Line (Roman Urdu)</th></tr>
+            <tr><td>1</td><td>Civics</td><td>Study of citizen rights and duties</td><td>Shehriyon ke haqooq aur farz ka study</td></tr>
+            <tr><td>2</td><td>Ethics</td><td>Study of right and wrong behavior</td><td>Sahi aur galat ki pahchan</td></tr>
+            <tr><td>3</td><td>Whistle Blowing</td><td>Exposing internal wrongdoing</td><td>Andar ki galati bahar batana</td></tr>
+            <tr><td>4</td><td>Deontology</td><td>Ethics based on rules and duties</td><td>Rules aur farz par based ethics</td></tr>
+            <tr><td>5</td><td>Utilitarianism</td><td>Ethics based on consequences</td><td>Natijon par based ethics</td></tr>
+            <tr><td>6</td><td>Virus</td><td>Malware that attaches to files</td><td>Files se chipakne wala malware</td></tr>
+            <tr><td>7</td><td>Worm</td><td>Self-replicating network malware</td><td>Khud copy karne wala malware</td></tr>
+            <tr><td>8</td><td>SRS</td><td>Official document of requirements</td><td>Requirements ki official document</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- FINAL TIPS -->
+    <div class="section">
+        <div class="section-title">
+            🎯 Final Exam Tips - 100 Marks Ke Liye
+        </div>
+        <div class="keyword-grid">
+            <div class="keyword-item">⭐ Definitions yaad karo - upar di gayi hain, ratt lo</div>
+            <div class="keyword-item">⭐ Keywords samjho - har keyword Roman Urdu mein explain hai</div>
+            <div class="keyword-item">⭐ Examples likho - jo diye hain woh likh do, marks milenge</div>
+            <div class="keyword-item">⭐ Whistle Blowing - 8 stages + De George ke 5 conditions ratt lo</div>
+            <div class="keyword-item">⭐ Sasser Worm - German teenager, Delta flights, community service yaad rakho</div>
+            <div class="keyword-item">⭐ Ethical Theories - har theory ka ek example apne words mein likhna</div>
+        </div>
+        <div class="memory-shortcut" style="margin-top: 20px;">
+            💯 InshaAllah agar aap ne yeh sab parh liya toh 100 marks confirmed hain! 💯
+        </div>
+    </div>
+
+    <footer>
+        📚 Exam Preparation Guide | Civics & Professional Ethics | Computer Science<br>
+        Best of Luck for Your Exam! 🎓
+    </footer>
+</div>
+</body>
+</html>
